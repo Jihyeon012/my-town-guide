@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="t"><title id="t">강정천 일러스트 (직접 제작)</title>
+<rect width="600" height="400" fill="#E5F3EC"/>
+<path d="M0 0 H600 V150 C450 120 380 160 300 150 C200 140 120 110 0 140 Z" fill="#3C7F46"/>
+<path d="M250 150 C220 230 120 280 60 400 H420 C380 300 340 220 350 150 Z" fill="#5CB8BD"/>
+<g fill="none" stroke="#E8F7FA" stroke-width="4" stroke-linecap="round"><path d="M200 300 q25 -8 50 0"/><path d="M280 240 q20 -6 40 0"/><path d="M140 360 q30 -8 60 0"/></g>
+<g fill="#3B3632"><ellipse cx="90" cy="250" rx="70" ry="30"/><ellipse cx="500" cy="280" rx="80" ry="34"/><ellipse cx="460" cy="190" rx="50" ry="22"/></g>
+<g fill="#F2C14E"><path d="M300 300 q14 -10 28 0 q-14 10 -28 0z"/><path d="M250 340 q14 -10 28 0 q-14 10 -28 0z"/></g>
+</svg>

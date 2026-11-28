@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>하루 코스 | 서귀포 신시가지 첫걸음</title>
+<meta name="description" content="맑은 날과 비 온 다음 날, 서귀포 신시가지 하루 동선">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script>
+  // 화면이 그려지기 전에 테마 적용 (깜빡임 방지) + JS 동작 표시
+  (function(){var r=document.documentElement;r.classList.add('js');
+  try{var t=localStorage.getItem('sgp-theme');
+  if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))r.classList.add('dark');}catch(e){}})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @custom-variant dark (&:where(.dark, .dark *));
+  @theme {
+    --color-tangerine-50: #FFF6EC;
+    --color-tangerine-100: #FFE8CC;
+    --color-tangerine-300: #FDB36B;
+    --color-tangerine-500: #F28C28;
+    --color-tangerine-700: #B85E0B;
+    --color-basalt-50: #F5F3F0;
+    --color-basalt-200: #D9D4CE;
+    --color-basalt-600: #5A524B;
+    --color-basalt-800: #3B3632;
+    --color-basalt-900: #22201E;
+    --color-basalt-950: #161514;
+    --color-sea-100: #DDF1F0;
+    --color-sea-300: #7FC6C9;
+    --color-sea-500: #1E8A8F;
+    --color-sea-700: #0F6E74;
+    --color-sea-900: #0B4F54;
+    --font-sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  }
+</style>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-tangerine-50 text-basalt-900 dark:bg-basalt-950 dark:text-basalt-50 font-sans antialiased min-h-screen flex flex-col">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white text-basalt-900 px-3 py-2 rounded z-50">본문 바로가기</a>
+<header class="sticky top-0 z-40 bg-tangerine-50/90 dark:bg-basalt-950/90 backdrop-blur border-b border-basalt-200 dark:border-basalt-800">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="주 메뉴">
+    <a href="index.html" class="flex items-center gap-2 font-extrabold text-lg">
+      <img src="images/favicon.svg" alt="" width="28" height="28">
+      <span>신시가지 <span class="text-tangerine-700 dark:text-tangerine-300">첫걸음</span></span>
+    </a>
+    <div class="hidden md:flex items-center gap-1">
+<a href="index.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">홈</a>
+<a href="food.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">맛집</a>
+<a href="places.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">명소</a>
+<a href="course.html" class="px-3 py-2 rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-current="page">하루 코스</a>
+      <span class="w-2"></span><button type="button" data-theme-toggle class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600 hover:bg-tangerine-100 dark:hover:bg-basalt-800" aria-label="어두운 모드로 바꾸기" aria-pressed="false"><span data-theme-icon aria-hidden="true">🌙</span></button>
+    </div>
+    <div class="flex md:hidden items-center gap-2">
+      <button type="button" data-theme-toggle class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600 hover:bg-tangerine-100 dark:hover:bg-basalt-800" aria-label="어두운 모드로 바꾸기" aria-pressed="false"><span data-theme-icon aria-hidden="true">🌙</span></button>
+      <button id="menu-btn" type="button" class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600" aria-controls="mobile-menu" aria-expanded="false" aria-label="메뉴 열기">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-1">
+<a href="index.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">홈</a>
+<a href="food.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">맛집</a>
+<a href="places.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">명소</a>
+<a href="course.html" class="block px-4 py-3 rounded-xl bg-tangerine-500 text-basalt-900 font-bold" aria-current="page">하루 코스</a>
+  </div>
+</header>
+<main id="main" class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-12 pb-6 reveal">
+  <p class="text-sm font-bold tracking-widest text-sea-700 dark:text-sea-300">ONE DAY · 하루 코스</p>
+  <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold">날씨가 코스를 고른다</h1>
+  <p class="mt-3 max-w-2xl text-basalt-600 dark:text-basalt-200 leading-relaxed">이 동네의 엉또폭포는 비가 와야만 나타나요. 그래서 하루 코스를 두 가지로 준비했어요. 오늘 날씨를 고르세요.</p>
+</section><section class="max-w-3xl mx-auto px-4 pb-6">
+  <div class="inline-flex rounded-full border border-basalt-200 dark:border-basalt-600 p-1 bg-white dark:bg-basalt-900" role="group" aria-label="날씨 선택">
+    <button type="button" data-plan="sunny" aria-pressed="true" class="px-5 py-2 rounded-full font-bold bg-sea-700 text-white">☀ 맑은 날</button>
+    <button type="button" data-plan="rain" aria-pressed="false" class="px-5 py-2 rounded-full font-bold">☔ 비 온 다음 날</button>
+  </div>
+  <p class="mt-3 text-sm text-basalt-600 dark:text-basalt-200">장소 사이 이동은 자동차를 권해요. 이동 시간과 버스 노선은 확인 필요 — 출발 전에 지도 앱으로 확인하세요.</p>
+</section>
+<section class="max-w-3xl mx-auto px-4 pb-16">
+  <div data-plan-panel="sunny">
+    <h2 class="sr-only">맑은 날 코스</h2>
+    <ol class="relative border-l-2 border-dashed border-tangerine-300 ml-4 pl-2"><li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">☀</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">오전</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="places.html" class="hover:underline underline-offset-4">강정천 산책</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">사계절 맑은 물이 흐르는 개울을 따라 천천히 걸으며 하루를 열어요.</p>
+      </div>
+    </li>
+<li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">🍖</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">점심</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="food.html" class="hover:underline underline-offset-4">화고 신시가지점</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">볏짚 초벌 흑돼지로 든든한 점심. 출처 기준 11시 영업 시작이에요.</p>
+      </div>
+    </li>
+<li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">⚽</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">오후</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="places.html" class="hover:underline underline-offset-4">제주월드컵경기장 → 카페텐저린</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">신시가지의 랜드마크를 밖에서 둘러본 뒤, 귤밭 카페 옥상에서 범섬과 한라산을 함께 봐요.</p><p class="mt-2 text-sm text-tangerine-700 dark:text-tangerine-300">⚠ 카페텐저린은 출처 기준 18시까지예요.</p>
+      </div>
+    </li>
+<li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">🌅</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">저녁</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="places.html" class="hover:underline underline-offset-4">법환포구 노을 → 벙커하우스</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">잠녀 광장과 범섬 앞 방파제를 걸은 뒤, 바닷가 벙커 카페에서 하루를 마무리해요.</p><p class="mt-2 text-sm text-tangerine-700 dark:text-tangerine-300">⚠ 벙커하우스는 출처 기준 21시까지예요.</p>
+      </div>
+    </li></ol>
+  </div>
+  <div data-plan-panel="rain" class="hidden">
+    <h2 class="sr-only">비 온 다음 날 코스</h2>
+    <ol class="relative border-l-2 border-dashed border-sea-300 ml-4 pl-2"><li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">☔</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">오전</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="places.html" class="hover:underline underline-offset-4">엉또폭포</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">큰비가 온 다음 날에만 보이는 50m 물줄기. 이 동네에서 비 오는 날이 '특별한 날'이 되는 이유예요.</p><p class="mt-2 text-sm text-tangerine-700 dark:text-tangerine-300">⚠ 산간 70mm 이상 비가 온 뒤에 볼 수 있다고 안내돼요. 길이 미끄러우니 데크길로만 다니세요.</p>
+      </div>
+    </li>
+<li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">🍖</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">점심</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="food.html" class="hover:underline underline-offset-4">화고 신시가지점</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">실내에서 따뜻하게 흑돼지 구이로 몸을 녹여요.</p>
+      </div>
+    </li>
+<li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">☕</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">오후</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="food.html" class="hover:underline underline-offset-4">카페텐저린</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">비 오는 귤밭을 창밖으로 보며 브런치와 쉬어 가기.</p>
+      </div>
+    </li>
+<li class="reveal relative pl-10 pb-10 last:pb-0">
+      <span class="absolute left-0 top-0 w-8 h-8 grid place-items-center rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-hidden="true">🌊</span>
+      <div class="lift rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+        <p class="text-sm font-bold text-sea-700 dark:text-sea-300">저녁</p>
+        <h3 class="mt-1 text-xl font-extrabold"><a href="food.html" class="hover:underline underline-offset-4">벙커하우스</a></h3>
+        <p class="mt-2 leading-relaxed text-basalt-800 dark:text-basalt-200">큰 유리창 너머 비 내리는 범섬 바다. 비 오는 날의 실내 바다뷰예요.</p><p class="mt-2 text-sm text-tangerine-700 dark:text-tangerine-300">⚠ 비 온 뒤 강정천·포구 물가 접근은 피하세요.</p>
+      </div>
+    </li></ol>
+  </div>
+  <noscript><p class="mt-6 text-sm">자바스크립트가 꺼져 있어 맑은 날 코스만 보여요.</p></noscript>
+</section>
+</main>
+<footer class="mt-auto border-t border-basalt-200 dark:border-basalt-800 bg-white/60 dark:bg-basalt-900">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-basalt-600 dark:text-basalt-200 space-y-2">
+    <p><strong>정보 확인 기준</strong> · 장소 정보는 2026-11-28에 각 카드의 출처 링크(한국관광공사·비짓제주 정보를 옮겨 둔 관광정보 페이지 등)에서 확인했습니다. 영업시간·메뉴는 바뀔 수 있으니 방문 전 다시 확인하세요.</p>
+    <p><strong>이미지</strong> · 사이트의 모든 그림은 직접 만든 SVG 일러스트입니다. 실제 사진이 아닙니다.</p>
+    <p>개인 연락처·주소는 싣지 않습니다. 가게 정보는 공개된 영업 정보만 사용했습니다.</p>
+  </div>
+  <!-- Tailwind 브라우저 CDN이 JS로 붙이는 클래스도 미리 만들도록 둔 목록 -->
+  <div class="hidden bg-tangerine-500 text-basalt-900 border-tangerine-500 bg-sea-700 text-white border-sea-700"></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

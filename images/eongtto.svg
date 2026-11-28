@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="t"><title id="t">엉또폭포 일러스트 (직접 제작)</title>
+<rect width="600" height="400" fill="#DDEFE6"/>
+<path d="M0 0 H230 V400 H0 Z" fill="#2F6B3A"/><path d="M370 0 H600 V400 H370 Z" fill="#2F6B3A"/>
+<path d="M180 0 C230 120 210 260 250 400 H170 C150 250 120 120 100 0 Z" fill="#3B3632"/>
+<path d="M420 0 C380 120 400 260 360 400 H440 C460 250 490 120 510 0 Z" fill="#3B3632"/>
+<rect x="268" y="40" width="64" height="300" rx="20" fill="#E8F7FA"/>
+<g stroke="#9ED8D6" stroke-width="5" stroke-linecap="round"><path d="M285 60 V320"/><path d="M300 50 V330"/><path d="M315 60 V320"/></g>
+<ellipse cx="300" cy="350" rx="150" ry="30" fill="#7FC6C9"/><ellipse cx="300" cy="345" rx="90" ry="14" fill="#E8F7FA" opacity=".8"/>
+<g fill="#3C7F46"><circle cx="60" cy="60" r="50"/><circle cx="540" cy="80" r="55"/><circle cx="90" cy="300" r="60"/><circle cx="520" cy="320" r="60"/></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="t"><title id="t">법환포구와 범섬 일러스트 (직접 제작)</title>
+<rect width="600" height="400" fill="#FFE8CC"/>
+<path d="M250 210 C280 140 330 130 355 160 C375 125 430 130 460 190 L480 210 Z" fill="#3B3632"/>
+<rect y="205" width="600" height="195" fill="#1E8A8F"/>
+<path d="M0 300 H330 V330 H0 Z" fill="#2B2A28"/><rect x="300" y="250" width="20" height="60" fill="#E6533C"/><rect x="296" y="244" width="28" height="10" fill="#2B2A28"/>
+<g fill="#2B2A28"><circle cx="90" cy="285" r="11"/><path d="M80 296 h20 v6 h-20z"/></g>
+<g fill="none" stroke="#9ED8D6" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M360 260 q30 -9 60 0 t60 0"/><path d="M80 360 q30 -9 60 0 t60 0 t60 0"/></g>
+<circle cx="120" cy="90" r="40" fill="#F28C28" opacity=".85"/>
+</svg>

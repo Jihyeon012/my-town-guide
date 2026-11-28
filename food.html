@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>맛집 | 서귀포 신시가지 첫걸음</title>
+<meta name="description" content="서귀포 신시가지 근처 맛집과 카페 카드, 출처 표시">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script>
+  // 화면이 그려지기 전에 테마 적용 (깜빡임 방지) + JS 동작 표시
+  (function(){var r=document.documentElement;r.classList.add('js');
+  try{var t=localStorage.getItem('sgp-theme');
+  if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))r.classList.add('dark');}catch(e){}})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @custom-variant dark (&:where(.dark, .dark *));
+  @theme {
+    --color-tangerine-50: #FFF6EC;
+    --color-tangerine-100: #FFE8CC;
+    --color-tangerine-300: #FDB36B;
+    --color-tangerine-500: #F28C28;
+    --color-tangerine-700: #B85E0B;
+    --color-basalt-50: #F5F3F0;
+    --color-basalt-200: #D9D4CE;
+    --color-basalt-600: #5A524B;
+    --color-basalt-800: #3B3632;
+    --color-basalt-900: #22201E;
+    --color-basalt-950: #161514;
+    --color-sea-100: #DDF1F0;
+    --color-sea-300: #7FC6C9;
+    --color-sea-500: #1E8A8F;
+    --color-sea-700: #0F6E74;
+    --color-sea-900: #0B4F54;
+    --font-sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  }
+</style>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-tangerine-50 text-basalt-900 dark:bg-basalt-950 dark:text-basalt-50 font-sans antialiased min-h-screen flex flex-col">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white text-basalt-900 px-3 py-2 rounded z-50">본문 바로가기</a>
+<header class="sticky top-0 z-40 bg-tangerine-50/90 dark:bg-basalt-950/90 backdrop-blur border-b border-basalt-200 dark:border-basalt-800">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="주 메뉴">
+    <a href="index.html" class="flex items-center gap-2 font-extrabold text-lg">
+      <img src="images/favicon.svg" alt="" width="28" height="28">
+      <span>신시가지 <span class="text-tangerine-700 dark:text-tangerine-300">첫걸음</span></span>
+    </a>
+    <div class="hidden md:flex items-center gap-1">
+<a href="index.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">홈</a>
+<a href="food.html" class="px-3 py-2 rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-current="page">맛집</a>
+<a href="places.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">명소</a>
+<a href="course.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">하루 코스</a>
+      <span class="w-2"></span><button type="button" data-theme-toggle class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600 hover:bg-tangerine-100 dark:hover:bg-basalt-800" aria-label="어두운 모드로 바꾸기" aria-pressed="false"><span data-theme-icon aria-hidden="true">🌙</span></button>
+    </div>
+    <div class="flex md:hidden items-center gap-2">
+      <button type="button" data-theme-toggle class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600 hover:bg-tangerine-100 dark:hover:bg-basalt-800" aria-label="어두운 모드로 바꾸기" aria-pressed="false"><span data-theme-icon aria-hidden="true">🌙</span></button>
+      <button id="menu-btn" type="button" class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600" aria-controls="mobile-menu" aria-expanded="false" aria-label="메뉴 열기">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-1">
+<a href="index.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">홈</a>
+<a href="food.html" class="block px-4 py-3 rounded-xl bg-tangerine-500 text-basalt-900 font-bold" aria-current="page">맛집</a>
+<a href="places.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">명소</a>
+<a href="course.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">하루 코스</a>
+  </div>
+</header>
+<main id="main" class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-12 pb-6 reveal">
+  <p class="text-sm font-bold tracking-widest text-sea-700 dark:text-sea-300">FOOD · 맛집</p>
+  <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold">한 끼도 동네답게</h1>
+  <p class="mt-3 max-w-2xl text-basalt-600 dark:text-basalt-200 leading-relaxed">신시가지와 바로 옆 법환·강정 바닷가의 식당·카페예요. 영업 정보는 바뀔 수 있으니 출처와 함께 다시 확인하세요.</p>
+</section><section class="max-w-6xl mx-auto px-4 pb-4">
+  <div class="flex flex-wrap items-center gap-2" role="group" aria-label="종류별 필터">
+    <button type="button" data-filter="all" aria-pressed="true" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold bg-sea-700 text-white border-sea-700">전체</button><button type="button" data-filter="korean" aria-pressed="false" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold ">한식</button><button type="button" data-filter="seafood" aria-pressed="false" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold ">해산물</button><button type="button" data-filter="cafe" aria-pressed="false" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold ">카페</button>
+    <span class="hidden sm:block flex-1"></span>
+    <button type="button" id="fav-only" aria-pressed="false" class="px-4 py-2 rounded-full border border-tangerine-500 text-sm font-semibold">☆ 즐겨찾기만 보기</button>
+  </div>
+  <p class="mt-3 text-sm text-basalt-600 dark:text-basalt-200" aria-live="polite">보이는 곳: <strong id="result-count">-</strong></p>
+</section><section class="max-w-6xl mx-auto px-4 pb-16">
+  <div data-card-grid class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+    <article data-card data-id="food-hwago" data-category="korean" class="reveal lift flex flex-col rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+  <div class="flex items-start justify-between gap-3">
+    <div>
+      <p class="text-xs font-bold text-sea-700 dark:text-sea-300">한식 · 흑돼지</p>
+      <h2 class="mt-1 text-xl font-extrabold">화고 신시가지점</h2>
+    </div>
+    <button type="button" data-fav="food-hwago" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+  </div>
+  <dl class="mt-4 space-y-2 text-sm">
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">대표 메뉴</dt><dd>숙성흑돼지근고기</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">위치</dt><dd>강정동 · 신서로32번길</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">영업</dt><dd>11:00~24:00, 연중무휴 (출처 기준)</dd></div>
+  </dl>
+  <p class="mt-4 leading-relaxed text-basalt-800 dark:text-basalt-200">흑돼지를 볏짚으로 초벌해 굽는 방식이 특징인 구이집이에요. 월드컵경기장 근처라 코스 중간 점심으로 넣기 좋아요.</p>
+  <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+    <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-sea-100 text-sea-900 dark:bg-sea-900 dark:text-sea-100">✓ 출처 확인</span>
+    <a href="https://www.ktriptips.com/kor/food/2844094" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 관광정보 페이지 (원출처: 한국관광공사)</a>
+  </div>
+</article><article data-card data-id="food-haenyeo" data-category="seafood" class="reveal lift flex flex-col rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+  <div class="flex items-start justify-between gap-3">
+    <div>
+      <p class="text-xs font-bold text-sea-700 dark:text-sea-300">해산물</p>
+      <h2 class="mt-1 text-xl font-extrabold">강정해녀의집</h2>
+    </div>
+    <button type="button" data-fav="food-haenyeo" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+  </div>
+  <dl class="mt-4 space-y-2 text-sm">
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">대표 메뉴</dt><dd>확인 필요</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">위치</dt><dd>강정동 · 강정포구 앞</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">영업</dt><dd>확인 필요</dd></div>
+  </dl>
+  <p class="mt-4 leading-relaxed text-basalt-800 dark:text-basalt-200">강정포구 앞에서 해녀들이 순번을 정해 함께 운영하는 식당으로 소개돼요. 대표 메뉴와 영업시간은 아직 확인하지 못했어요.</p>
+  <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+    <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-tangerine-100 text-tangerine-700 dark:bg-basalt-800 dark:text-tangerine-300">! 일부 확인 필요</span>
+    <a href="https://www.diningcode.com/magazine.php?bid=c480c4bbf75e" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 다이닝코드 매거진</a>
+  </div>
+</article><article data-card data-id="food-tangerine" data-category="cafe" class="reveal lift flex flex-col rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+  <div class="flex items-start justify-between gap-3">
+    <div>
+      <p class="text-xs font-bold text-sea-700 dark:text-sea-300">카페 · 브런치</p>
+      <h2 class="mt-1 text-xl font-extrabold">카페텐저린</h2>
+    </div>
+    <button type="button" data-fav="food-tangerine" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+  </div>
+  <dl class="mt-4 space-y-2 text-sm">
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">대표 메뉴</dt><dd>미니샐러드 (크로플·버거칩스 등)</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">위치</dt><dd>법환동 · 이어도로</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">영업</dt><dd>09:00~18:00, 연중무휴 (출처 기준)</dd></div>
+  </dl>
+  <p class="mt-4 leading-relaxed text-basalt-800 dark:text-basalt-200">귤밭을 낀 브런치 카페예요. 옥상에서는 범섬 바다, 반대편으로는 한라산을 함께 볼 수 있다고 소개돼요.</p>
+  <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+    <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-sea-100 text-sea-900 dark:bg-sea-900 dark:text-sea-100">✓ 출처 확인</span>
+    <a href="https://www.ktriptips.com/kor/food/2844044" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 관광정보 페이지 (원출처: 한국관광공사)</a>
+  </div>
+</article><article data-card data-id="food-bunker" data-category="cafe" class="reveal lift flex flex-col rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800 p-6">
+  <div class="flex items-start justify-between gap-3">
+    <div>
+      <p class="text-xs font-bold text-sea-700 dark:text-sea-300">카페</p>
+      <h2 class="mt-1 text-xl font-extrabold">벙커하우스</h2>
+    </div>
+    <button type="button" data-fav="food-bunker" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+  </div>
+  <dl class="mt-4 space-y-2 text-sm">
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">대표 메뉴</dt><dd>벙커 크림 땅콩라떼</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">위치</dt><dd>법환동 · 막숙포로41번길</dd></div>
+    <div class="flex gap-2"><dt class="shrink-0 w-16 font-bold">영업</dt><dd>09:00~21:00, 연중무휴 (출처 기준)</dd></div>
+  </dl>
+  <p class="mt-4 leading-relaxed text-basalt-800 dark:text-basalt-200">반원형 벙커 모양 건물이 눈에 띄는 바닷가 카페예요. 큰 유리창 너머로 범섬 쪽 바다를 보며 쉬어 가기 좋아요.</p>
+  <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+    <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-sea-100 text-sea-900 dark:bg-sea-900 dark:text-sea-100">✓ 출처 확인</span>
+    <a href="https://www.ktriptips.com/kor/food/2859187" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 관광정보 페이지 (원출처: 한국관광공사)</a>
+  </div>
+</article>
+    <p id="empty-msg" class="hidden col-span-full text-center py-12 rounded-2xl border-2 border-dashed border-basalt-200 dark:border-basalt-600 text-basalt-600 dark:text-basalt-200">
+  조건에 맞는 곳이 없어요. 다른 종류를 고르거나, 카드의 ☆ 저장 버튼으로 즐겨찾기를 먼저 담아 보세요.
+</p>
+  </div>
+</section>
+</main>
+<footer class="mt-auto border-t border-basalt-200 dark:border-basalt-800 bg-white/60 dark:bg-basalt-900">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-basalt-600 dark:text-basalt-200 space-y-2">
+    <p><strong>정보 확인 기준</strong> · 장소 정보는 2026-11-28에 각 카드의 출처 링크(한국관광공사·비짓제주 정보를 옮겨 둔 관광정보 페이지 등)에서 확인했습니다. 영업시간·메뉴는 바뀔 수 있으니 방문 전 다시 확인하세요.</p>
+    <p><strong>이미지</strong> · 사이트의 모든 그림은 직접 만든 SVG 일러스트입니다. 실제 사진이 아닙니다.</p>
+    <p>개인 연락처·주소는 싣지 않습니다. 가게 정보는 공개된 영업 정보만 사용했습니다.</p>
+  </div>
+  <!-- Tailwind 브라우저 CDN이 JS로 붙이는 클래스도 미리 만들도록 둔 목록 -->
+  <div class="hidden bg-tangerine-500 text-basalt-900 border-tangerine-500 bg-sea-700 text-white border-sea-700"></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

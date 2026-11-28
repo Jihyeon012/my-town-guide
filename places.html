@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>명소 | 서귀포 신시가지 첫걸음</title>
+<meta name="description" content="서귀포 신시가지 근처 명소 카드, 찾아가는 방법과 출처">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<script>
+  // 화면이 그려지기 전에 테마 적용 (깜빡임 방지) + JS 동작 표시
+  (function(){var r=document.documentElement;r.classList.add('js');
+  try{var t=localStorage.getItem('sgp-theme');
+  if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))r.classList.add('dark');}catch(e){}})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @custom-variant dark (&:where(.dark, .dark *));
+  @theme {
+    --color-tangerine-50: #FFF6EC;
+    --color-tangerine-100: #FFE8CC;
+    --color-tangerine-300: #FDB36B;
+    --color-tangerine-500: #F28C28;
+    --color-tangerine-700: #B85E0B;
+    --color-basalt-50: #F5F3F0;
+    --color-basalt-200: #D9D4CE;
+    --color-basalt-600: #5A524B;
+    --color-basalt-800: #3B3632;
+    --color-basalt-900: #22201E;
+    --color-basalt-950: #161514;
+    --color-sea-100: #DDF1F0;
+    --color-sea-300: #7FC6C9;
+    --color-sea-500: #1E8A8F;
+    --color-sea-700: #0F6E74;
+    --color-sea-900: #0B4F54;
+    --font-sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  }
+</style>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-tangerine-50 text-basalt-900 dark:bg-basalt-950 dark:text-basalt-50 font-sans antialiased min-h-screen flex flex-col">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white text-basalt-900 px-3 py-2 rounded z-50">본문 바로가기</a>
+<header class="sticky top-0 z-40 bg-tangerine-50/90 dark:bg-basalt-950/90 backdrop-blur border-b border-basalt-200 dark:border-basalt-800">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="주 메뉴">
+    <a href="index.html" class="flex items-center gap-2 font-extrabold text-lg">
+      <img src="images/favicon.svg" alt="" width="28" height="28">
+      <span>신시가지 <span class="text-tangerine-700 dark:text-tangerine-300">첫걸음</span></span>
+    </a>
+    <div class="hidden md:flex items-center gap-1">
+<a href="index.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">홈</a>
+<a href="food.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">맛집</a>
+<a href="places.html" class="px-3 py-2 rounded-full bg-tangerine-500 text-basalt-900 font-bold" aria-current="page">명소</a>
+<a href="course.html" class="px-3 py-2 rounded-full text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">하루 코스</a>
+      <span class="w-2"></span><button type="button" data-theme-toggle class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600 hover:bg-tangerine-100 dark:hover:bg-basalt-800" aria-label="어두운 모드로 바꾸기" aria-pressed="false"><span data-theme-icon aria-hidden="true">🌙</span></button>
+    </div>
+    <div class="flex md:hidden items-center gap-2">
+      <button type="button" data-theme-toggle class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600 hover:bg-tangerine-100 dark:hover:bg-basalt-800" aria-label="어두운 모드로 바꾸기" aria-pressed="false"><span data-theme-icon aria-hidden="true">🌙</span></button>
+      <button id="menu-btn" type="button" class="w-10 h-10 grid place-items-center rounded-full border border-basalt-200 dark:border-basalt-600" aria-controls="mobile-menu" aria-expanded="false" aria-label="메뉴 열기">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-1">
+<a href="index.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">홈</a>
+<a href="food.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">맛집</a>
+<a href="places.html" class="block px-4 py-3 rounded-xl bg-tangerine-500 text-basalt-900 font-bold" aria-current="page">명소</a>
+<a href="course.html" class="block px-4 py-3 rounded-xl text-basalt-800 hover:bg-tangerine-100 dark:text-basalt-200 dark:hover:bg-basalt-800">하루 코스</a>
+  </div>
+</header>
+<main id="main" class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-12 pb-6 reveal">
+  <p class="text-sm font-bold tracking-widest text-sea-700 dark:text-sea-300">PLACES · 명소</p>
+  <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold">걸어서, 바다까지</h1>
+  <p class="mt-3 max-w-2xl text-basalt-600 dark:text-basalt-200 leading-relaxed">신시가지에서 차로 금방 닿는 자연과 문화 명소예요. 그림은 직접 만든 일러스트이며, 직접 찍은 사진(사람 얼굴 없는 풍경)으로 바꿔 넣을 수 있어요.</p>
+</section><section class="max-w-6xl mx-auto px-4 pb-4">
+  <div class="flex flex-wrap items-center gap-2" role="group" aria-label="종류별 필터">
+    <button type="button" data-filter="all" aria-pressed="true" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold bg-sea-700 text-white border-sea-700">전체</button><button type="button" data-filter="nature" aria-pressed="false" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold ">자연</button><button type="button" data-filter="culture" aria-pressed="false" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold ">문화</button><button type="button" data-filter="other" aria-pressed="false" class="px-4 py-2 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold ">기타</button>
+    <span class="hidden sm:block flex-1"></span>
+    <button type="button" id="fav-only" aria-pressed="false" class="px-4 py-2 rounded-full border border-tangerine-500 text-sm font-semibold">☆ 즐겨찾기만 보기</button>
+  </div>
+  <p class="mt-3 text-sm text-basalt-600 dark:text-basalt-200" aria-live="polite">보이는 곳: <strong id="result-count">-</strong></p>
+</section><section class="max-w-6xl mx-auto px-4 pb-16">
+  <div data-card-grid class="grid gap-6 grid-cols-1 sm:grid-cols-2">
+    <article data-card data-id="place-eongtto" data-category="nature" class="reveal lift flex flex-col overflow-hidden rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800">
+  <figure class="relative">
+    <img src="images/eongtto.svg" alt="엉또폭포 일러스트" width="600" height="400" class="w-full aspect-[3/2] object-cover" loading="lazy">
+    <figcaption class="absolute bottom-2 left-2 text-[11px] px-2 py-0.5 rounded bg-basalt-900/70 text-white">직접 제작 일러스트 · 실제 사진 아님</figcaption>
+  </figure>
+  <div class="flex flex-col flex-1 p-6">
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <p class="text-xs font-bold text-sea-700 dark:text-sea-300">자연</p>
+        <h2 class="mt-1 text-xl font-extrabold">엉또폭포</h2>
+      </div>
+      <button type="button" data-fav="place-eongtto" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+    </div>
+    <p class="mt-3 leading-relaxed text-basalt-800 dark:text-basalt-200">평소에는 물이 없는 마른 절벽이지만, 한라산 쪽에 큰비가 온 뒤에만 높이 약 50m 물줄기가 쏟아지는 &#x27;숨은 폭포&#x27;예요. &#x27;엉또&#x27;는 작은 굴(엉)의 입구(도)라는 제주어에서 왔어요.</p>
+    <div class="mt-4 rounded-2xl bg-sea-100/70 dark:bg-basalt-800 p-4 text-sm">
+      <p class="font-bold">🧭 찾아가는 방법</p>
+      <p class="mt-1">내비게이션에 &#x27;엉또폭포 주차장&#x27; 검색 → 주차 후 데크길을 따라 걸어 들어가요. 입장료 무료 (출처 기준).</p>
+    </div>
+    <p class="mt-3 text-sm text-basalt-600 dark:text-basalt-200">💡 산간에 70mm 이상 비가 온 뒤에 폭포를 볼 수 있다고 안내돼요. 맑은 날에는 물이 없을 수 있어요.</p>
+    <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+      <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-sea-100 text-sea-900 dark:bg-sea-900 dark:text-sea-100">✓ 출처 확인</span>
+      <a href="https://www.ktriptips.com/kor/tourspot/127052" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 관광정보 페이지 (원출처: 비짓제주)</a>
+    </div>
+  </div>
+</article><article data-card data-id="place-beophwan" data-category="culture" class="reveal lift flex flex-col overflow-hidden rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800">
+  <figure class="relative">
+    <img src="images/beophwan.svg" alt="법환포구 일러스트" width="600" height="400" class="w-full aspect-[3/2] object-cover" loading="lazy">
+    <figcaption class="absolute bottom-2 left-2 text-[11px] px-2 py-0.5 rounded bg-basalt-900/70 text-white">직접 제작 일러스트 · 실제 사진 아님</figcaption>
+  </figure>
+  <div class="flex flex-col flex-1 p-6">
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <p class="text-xs font-bold text-sea-700 dark:text-sea-300">문화 · 바다</p>
+        <h2 class="mt-1 text-xl font-extrabold">법환포구</h2>
+      </div>
+      <button type="button" data-fav="place-beophwan" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+    </div>
+    <p class="mt-3 leading-relaxed text-basalt-800 dark:text-basalt-200">고려 말 최영 장군이 막사를 쳤다는 이야기에서 &#x27;막숙개&#x27;라는 옛 이름이 생긴 포구예요. 해녀 조각상이 있는 잠녀 광장이 있고, 바로 앞바다에 범섬이 떠 있어요.</p>
+    <div class="mt-4 rounded-2xl bg-sea-100/70 dark:bg-basalt-800 p-4 text-sm">
+      <p class="font-bold">🧭 찾아가는 방법</p>
+      <p class="mt-1">제주올레 7코스가 지나는 곳이라 걸어서 둘러보기 좋아요. 주차 가능, 상시 개방 (출처 기준).</p>
+    </div>
+    <p class="mt-3 text-sm text-basalt-600 dark:text-basalt-200">💡 범섬은 바라보는 곳이에요. 일반인 출입은 제한된다고 알려져 있어요.</p>
+    <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+      <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-sea-100 text-sea-900 dark:bg-sea-900 dark:text-sea-100">✓ 출처 확인</span>
+      <a href="https://www.ktriptips.com/kor/tourspot/2738728" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 관광정보 페이지 (원출처: 비짓제주)</a>
+    </div>
+  </div>
+</article><article data-card data-id="place-gangjeong" data-category="nature" class="reveal lift flex flex-col overflow-hidden rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800">
+  <figure class="relative">
+    <img src="images/gangjeong.svg" alt="강정천 일러스트" width="600" height="400" class="w-full aspect-[3/2] object-cover" loading="lazy">
+    <figcaption class="absolute bottom-2 left-2 text-[11px] px-2 py-0.5 rounded bg-basalt-900/70 text-white">직접 제작 일러스트 · 실제 사진 아님</figcaption>
+  </figure>
+  <div class="flex flex-col flex-1 p-6">
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <p class="text-xs font-bold text-sea-700 dark:text-sea-300">자연</p>
+        <h2 class="mt-1 text-xl font-extrabold">강정천</h2>
+      </div>
+      <button type="button" data-fav="place-gangjeong" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+    </div>
+    <p class="mt-3 leading-relaxed text-basalt-800 dark:text-basalt-200">제주 하천 대부분이 마른 하천인 것과 달리 사계절 맑은 물이 흐르는 개울이에요. 은어가 살고, 천연기념물 원앙을 볼 수도 있다고 소개돼요.</p>
+    <div class="mt-4 rounded-2xl bg-sea-100/70 dark:bg-basalt-800 p-4 text-sm">
+      <p class="font-bold">🧭 찾아가는 방법</p>
+      <p class="mt-1">서귀포시 강정동에 있어요. 주차 가능, 상시 개방, 입장료 무료 (출처 기준).</p>
+    </div>
+    <p class="mt-3 text-sm text-basalt-600 dark:text-basalt-200">💡 서귀포 식수원과 연결된 하천이라 깨끗하게 이용해 주세요. 비가 온 뒤에는 물가 접근을 조심하세요.</p>
+    <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+      <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-sea-100 text-sea-900 dark:bg-sea-900 dark:text-sea-100">✓ 출처 확인</span>
+      <a href="https://www.ktriptips.com/kor/tourspot/127050" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 관광정보 페이지 (원출처: 비짓제주)</a>
+    </div>
+  </div>
+</article><article data-card data-id="place-stadium" data-category="other" class="reveal lift flex flex-col overflow-hidden rounded-3xl bg-white dark:bg-basalt-900 shadow-md hover:shadow-xl border border-basalt-200/60 dark:border-basalt-800">
+  <figure class="relative">
+    <img src="images/stadium.svg" alt="제주월드컵경기장 일러스트" width="600" height="400" class="w-full aspect-[3/2] object-cover" loading="lazy">
+    <figcaption class="absolute bottom-2 left-2 text-[11px] px-2 py-0.5 rounded bg-basalt-900/70 text-white">직접 제작 일러스트 · 실제 사진 아님</figcaption>
+  </figure>
+  <div class="flex flex-col flex-1 p-6">
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <p class="text-xs font-bold text-sea-700 dark:text-sea-300">기타 · 스포츠</p>
+        <h2 class="mt-1 text-xl font-extrabold">제주월드컵경기장</h2>
+      </div>
+      <button type="button" data-fav="place-stadium" aria-pressed="false" aria-label="즐겨찾기에 담기" class="shrink-0 px-3 py-1.5 rounded-full border border-basalt-200 dark:border-basalt-600 text-sm font-semibold">☆ 저장</button>
+    </div>
+    <p class="mt-3 leading-relaxed text-basalt-800 dark:text-basalt-200">2002 FIFA 월드컵을 위해 2001년 12월에 문을 연 경기장으로, 신시가지의 대표 건물이에요. 지붕은 제주 전통 고깃배의 그물 모양을 본떴다고 해요.</p>
+    <div class="mt-4 rounded-2xl bg-sea-100/70 dark:bg-basalt-800 p-4 text-sm">
+      <p class="font-bold">🧭 찾아가는 방법</p>
+      <p class="mt-1">서귀포시 법환동, 신시가지 안에 있어요. 대중교통 노선과 내부 관람 가능 여부는 확인 필요.</p>
+    </div>
+    <p class="mt-3 text-sm text-basalt-600 dark:text-basalt-200">💡 제주유나이티드 홈구장으로 알려져 있어요. 경기 일정은 구단 공식 채널에서 확인하세요.</p>
+    <div class="mt-auto pt-5 flex flex-wrap items-center gap-2 text-sm">
+      <span class="inline-flex items-center gap-1 text-xs font-bold px-2 py-1 rounded-full bg-tangerine-100 text-tangerine-700 dark:bg-basalt-800 dark:text-tangerine-300">! 일부 확인 필요</span>
+      <a href="https://en.wikipedia.org/wiki/Jeju_World_Cup_Stadium" target="_blank" rel="noopener" class="underline underline-offset-4 text-sea-700 dark:text-sea-300 break-all">출처: 위키백과 (영문) · 건축물 정보</a>
+    </div>
+  </div>
+</article>
+    <p id="empty-msg" class="hidden col-span-full text-center py-12 rounded-2xl border-2 border-dashed border-basalt-200 dark:border-basalt-600 text-basalt-600 dark:text-basalt-200">
+  조건에 맞는 곳이 없어요. 다른 종류를 고르거나, 카드의 ☆ 저장 버튼으로 즐겨찾기를 먼저 담아 보세요.
+</p>
+  </div>
+</section>
+</main>
+<footer class="mt-auto border-t border-basalt-200 dark:border-basalt-800 bg-white/60 dark:bg-basalt-900">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-basalt-600 dark:text-basalt-200 space-y-2">
+    <p><strong>정보 확인 기준</strong> · 장소 정보는 2026-11-28에 각 카드의 출처 링크(한국관광공사·비짓제주 정보를 옮겨 둔 관광정보 페이지 등)에서 확인했습니다. 영업시간·메뉴는 바뀔 수 있으니 방문 전 다시 확인하세요.</p>
+    <p><strong>이미지</strong> · 사이트의 모든 그림은 직접 만든 SVG 일러스트입니다. 실제 사진이 아닙니다.</p>
+    <p>개인 연락처·주소는 싣지 않습니다. 가게 정보는 공개된 영업 정보만 사용했습니다.</p>
+  </div>
+  <!-- Tailwind 브라우저 CDN이 JS로 붙이는 클래스도 미리 만들도록 둔 목록 -->
+  <div class="hidden bg-tangerine-500 text-basalt-900 border-tangerine-500 bg-sea-700 text-white border-sea-700"></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

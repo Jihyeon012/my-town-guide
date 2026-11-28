@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+<title id="t">서귀포 신시가지 앞바다와 범섬 일러스트</title>
+<desc id="d">노을빛 하늘 아래 범섬 실루엣과 바다, 앞쪽의 귤나무를 그린 직접 제작 일러스트</desc>
+<style>@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(-18px)}}.wave{animation:drift 9s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.wave{animation:none}}</style>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3C2"/><stop offset=".55" stop-color="#FDB36B"/><stop offset="1" stop-color="#F28C28"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E8A8F"/><stop offset="1" stop-color="#0B4F54"/></linearGradient>
+</defs>
+<rect width="1200" height="600" fill="url(#sky)"/>
+<circle cx="860" cy="300" r="70" fill="#FFF4E0" opacity=".9"/>
+<path d="M600 345 C640 250 700 230 735 262 C760 215 830 220 870 300 L905 345 Z" fill="#3B3632"/>
+<path d="M120 352 C200 300 300 300 380 352 Z" fill="#5A524B" opacity=".7"/>
+<rect y="345" width="1200" height="255" fill="url(#sea)"/>
+<g class="wave" fill="none" stroke="#9ED8D6" stroke-width="3" stroke-linecap="round" opacity=".55">
+<path d="M40 400 q40 -12 80 0 t80 0 t80 0"/><path d="M520 430 q40 -12 80 0 t80 0 t80 0"/><path d="M880 390 q40 -12 80 0 t80 0"/><path d="M240 480 q40 -12 80 0 t80 0 t80 0"/>
+</g>
+<path d="M0 600 L0 520 C120 490 220 500 330 535 C420 560 520 560 600 600 Z" fill="#2B2A28"/>
+<g transform="translate(1010 420)">
+<rect x="-8" y="40" width="16" height="140" fill="#4A3B2C"/>
+<circle r="80" fill="#2F6B3A"/><circle cx="-50" cy="30" r="55" fill="#3C7F46"/><circle cx="55" cy="25" r="55" fill="#3C7F46"/>
+<g fill="#F28C28"><circle cx="-30" cy="-20" r="13"/><circle cx="25" cy="-35" r="13"/><circle cx="40" cy="20" r="13"/><circle cx="-60" cy="35" r="13"/><circle cx="5" cy="15" r="13"/><circle cx="70" cy="50" r="12"/></g>
+</g>
+</svg>

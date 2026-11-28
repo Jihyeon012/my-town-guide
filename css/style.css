@@ -1,0 +1,27 @@
+/* 공통 스타일: 애니메이션과 접근성 (Tailwind 외 보조 CSS) */
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+img, svg { max-width: 100%; height: auto; }
+
+/* 페이드 인: JS가 켜졌을 때만 숨겼다가 보여줌 → JS가 꺼져도 내용은 항상 보임 */
+.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* 카드 떠오르기 */
+.lift { transition: transform .25s ease, box-shadow .25s ease; }
+.lift:hover { transform: translateY(-6px); }
+
+/* 히어로 파도 일렁임 */
+@keyframes drift { 0%,100% { transform: translateX(0); } 50% { transform: translateX(-18px); } }
+.wave { animation: drift 9s ease-in-out infinite; }
+
+/* '동작 줄이기' 설정을 켠 사용자는 모든 애니메이션 끔 */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .lift, .lift:hover { transition: none; transform: none; }
+  .wave { animation: none; }
+}
+
+/* 키보드 사용자용 포커스 표시 */
+:focus-visible { outline: 3px solid #F28C28; outline-offset: 3px; border-radius: 6px; }
